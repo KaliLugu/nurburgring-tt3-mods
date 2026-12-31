@@ -1,0 +1,8 @@
+*.zip
+*.mp4
+/WIN32/
+/COMMON/
+/cache/
+/tests/
+EOF
+

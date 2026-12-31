@@ -1,0 +1,9 @@
+format = 1
+id = "nurburgring"
+nom = "Nürburgring Nordschleife"
+version = "20"
+auteurs = []
+description = "La Nordschleife du mod BeamNG ks_nord au centre de l'île, sur un relief refait : route, vibreurs, barrières (avec collision), panneaux, bâtiments et arbres BeamNG, sur Clypse section 1 : 19,1 km du pont au portique. Casse des portions de NorthEast et NorthWest."
+teste_en_jeu = false
+dependances = []
+incompatibles = ["autoroute", "ligne_droite"]
